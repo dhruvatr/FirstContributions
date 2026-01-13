@@ -1,4 +1,4 @@
-# Contributors
+ # Contributors
 
 # A great thanks to all the contributors for contributing in my project
 
@@ -101,3 +101,5 @@
 * [Xander Clemens](https://github.com/XanderRubio)
 * [zukizukizuki](https://github.com/zukizukizuki)
 * [Tanishka Sonawane](https://github.com/tanishka-sonawane)
+* [Dhruva Kumar T R](https://github.com/dhruvatr)
+
